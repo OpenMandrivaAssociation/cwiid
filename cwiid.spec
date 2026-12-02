@@ -9,10 +9,10 @@
 Summary:	Wiimote Interface
 Name:		cwiid
 Version:	0.6.02
-Release:	2
+Release:	3
 License:	GPL
 Group:		System/Kernel and hardware
-Url:		https://abstrakraft.org/cwiid/
+Url:		https://github.com/abstrakraft/cwiid
 Source0:	http://www.abstrakraft.org/%{name}-%{version}.tar.xz
 
 BuildRequires:	autoconf
